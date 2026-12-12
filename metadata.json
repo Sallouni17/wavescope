@@ -1,0 +1,6 @@
+{
+  "name": "WaveScope",
+  "description": "High-performance simulation waveform viewer with streaming VCD parsing, multi-resolution pyramid indexing, Web Workers, Canvas 2D rendering, and a matching C++17 engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
